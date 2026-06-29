@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1010" height="678" viewBox="0 0 1010 678" content="&lt;mxfile host=&quot;app.diagrams.net&quot; type=&quot;device&quot;&gt;&lt;diagram id=&quot;seq&quot; name=&quot;ログインする(UC-14) — drawio版&quot;&gt;&lt;mxGraphModel dx=&quot;900&quot; dy=&quot;700&quot; grid=&quot;1&quot; gridSize=&quot;10&quot; guides=&quot;1&quot; connect=&quot;1&quot; arrows=&quot;1&quot; fold=&quot;1&quot; page=&quot;1&quot; pageScale=&quot;1&quot; pageWidth=&quot;1010&quot; pageHeight=&quot;678&quot; math=&quot;0&quot; shadow=&quot;0&quot;&gt;&lt;root&gt;&lt;mxCell id=&quot;0&quot;/&gt;&lt;mxCell id=&quot;1&quot; parent=&quot;0&quot;/&gt;&lt;mxCell id=&quot;U&quot; value=&quot;利用者&quot; style=&quot;shape=umlLifeline;participant=umlActor;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;75&quot; y=&quot;20&quot; width=&quot;30&quot; height=&quot;612&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;UI&quot; value=&quot;S-009 ログイン&quot; style=&quot;shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;205&quot; y=&quot;20&quot; width=&quot;150&quot; height=&quot;612&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;AS&quot; value=&quot;AuthService&quot; style=&quot;shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;405&quot; y=&quot;20&quot; width=&quot;150&quot; height=&quot;612&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;API&quot; value=&quot;ApiClient&quot; style=&quot;shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;610&quot; y=&quot;20&quot; width=&quot;140&quot; height=&quot;612&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;SV&quot; value=&quot;サーバー(FastAPI)&quot; style=&quot;shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;810&quot; y=&quot;20&quot; width=&quot;160&quot; height=&quot;612&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;m0&quot; value=&quot;メール・パスワード入力 → ログイン&quot; style=&quot;html=1;verticalAlign=bottom;endArrow=block;rounded=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;mxPoint x=&quot;90&quot; y=&quot;104&quot; as=&quot;sourcePoint&quot;/&gt;&lt;mxPoint x=&quot;280&quot; y=&quot;104&quot; as=&quot;targetPoint&quot;/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;m1&quot; value=&quot;login(email, pw)&quot; style=&quot;html=1;verticalAlign=bottom;endArrow=block;rounded=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;mxPoint x=&quot;280&quot; y=&quot;148&quot; as=&quot;sourcePoint&quot;/&gt;&lt;mxPoint x=&quot;480&quot; y=&quot;148&quot; as=&quot;targetPoint&quot;/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;m2&quot; value=&quot;POST /auth/login (A-002)&quot; style=&quot;html=1;verticalAlign=bottom;endArrow=block;rounded=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;mxPoint x=&quot;480&quot; y=&quot;192&quot; as=&quot;sourcePoint&quot;/&gt;&lt;mxPoint x=&quot;680&quot; y=&quot;192&quot; as=&quot;targetPoint&quot;/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;m3&quot; value=&quot;HTTPS リクエスト&quot; style=&quot;html=1;verticalAlign=bottom;endArrow=block;rounded=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;mxPoint x=&quot;680&quot; y=&quot;236&quot; as=&quot;sourcePoint&quot;/&gt;&lt;mxPoint x=&quot;890&quot; y=&quot;236&quot; as=&quot;targetPoint&quot;/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;m4&quot; value=&quot;200 {token, account_id}&quot; style=&quot;html=1;verticalAlign=bottom;endArrow=block;rounded=0;dashed=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;mxPoint x=&quot;890&quot; y=&quot;280&quot; as=&quot;sourcePoint&quot;/&gt;&lt;mxPoint x=&quot;680&quot; y=&quot;280&quot; as=&quot;targetPoint&quot;/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;m5&quot; value=&quot;token&quot; style=&quot;html=1;verticalAlign=bottom;endArrow=block;rounded=0;dashed=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;mxPoint x=&quot;680&quot; y=&quot;324&quot; as=&quot;sourcePoint&quot;/&gt;&lt;mxPoint x=&quot;480&quot; y=&quot;324&quot; as=&quot;targetPoint&quot;/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;m6&quot; value=&quot;セッション確立&quot; style=&quot;html=1;verticalAlign=bottom;endArrow=block;rounded=0;dashed=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;mxPoint x=&quot;480&quot; y=&quot;368&quot; as=&quot;sourcePoint&quot;/&gt;&lt;mxPoint x=&quot;280&quot; y=&quot;368&quot; as=&quot;targetPoint&quot;/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;m7&quot; value=&quot;S-001 ホームへ&quot; style=&quot;html=1;verticalAlign=bottom;endArrow=block;rounded=0;dashed=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;mxPoint x=&quot;280&quot; y=&quot;412&quot; as=&quot;sourcePoint&quot;/&gt;&lt;mxPoint x=&quot;90&quot; y=&quot;412&quot; as=&quot;targetPoint&quot;/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;m8&quot; value=&quot;401 / 429&quot; style=&quot;html=1;verticalAlign=bottom;endArrow=block;rounded=0;dashed=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;mxPoint x=&quot;890&quot; y=&quot;456&quot; as=&quot;sourcePoint&quot;/&gt;&lt;mxPoint x=&quot;680&quot; y=&quot;456&quot; as=&quot;targetPoint&quot;/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;m9&quot; value=&quot;エラー&quot; style=&quot;html=1;verticalAlign=bottom;endArrow=block;rounded=0;dashed=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;mxPoint x=&quot;680&quot; y=&quot;500&quot; as=&quot;sourcePoint&quot;/&gt;&lt;mxPoint x=&quot;280&quot; y=&quot;500&quot; as=&quot;targetPoint&quot;/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;m10&quot; value=&quot;やさしいエラー表示&quot; style=&quot;html=1;verticalAlign=bottom;endArrow=block;rounded=0;dashed=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;mxPoint x=&quot;280&quot; y=&quot;544&quot; as=&quot;sourcePoint&quot;/&gt;&lt;mxPoint x=&quot;90&quot; y=&quot;544&quot; as=&quot;targetPoint&quot;/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;fr0&quot; value=&quot;alt 認証成功&quot; style=&quot;shape=umlFrame;whiteSpace=wrap;html=1;width=50;height=20;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;10&quot; y=&quot;254&quot; width=&quot;960&quot; height=&quot;312&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;fd0&quot; value=&quot;認証失敗&quot; style=&quot;endArrow=none;dashed=1;html=1;fontSize=10;verticalAlign=top;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;mxPoint x=&quot;10&quot; y=&quot;434&quot; as=&quot;sourcePoint&quot;/&gt;&lt;mxPoint x=&quot;970&quot; y=&quot;434&quot; as=&quot;targetPoint&quot;/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;&lt;/diagram&gt;&lt;/mxfile&gt;" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="90" y1="72" x2="90" y2="632" stroke="#999" stroke-dasharray="3 3"/>
+<line x1="280" y1="72" x2="280" y2="632" stroke="#999" stroke-dasharray="3 3"/>
+<line x1="480" y1="72" x2="480" y2="632" stroke="#999" stroke-dasharray="3 3"/>
+<line x1="680" y1="72" x2="680" y2="632" stroke="#999" stroke-dasharray="3 3"/>
+<line x1="890" y1="72" x2="890" y2="632" stroke="#999" stroke-dasharray="3 3"/>
+<circle cx="90" cy="26" r="7" fill="#fff" stroke="#333"/>
+<line x1="90" y1="33" x2="90" y2="50" stroke="#333"/>
+<line x1="79" y1="40" x2="101" y2="40" stroke="#333"/>
+<line x1="90" y1="50" x2="81" y2="64" stroke="#333"/>
+<line x1="90" y1="50" x2="99" y2="64" stroke="#333"/>
+<text x="90" y="70" font-size="11" text-anchor="middle">利用者</text>
+<rect x="205.0" y="18" width="150" height="38" rx="3" fill="#ECECFF" stroke="#9370DB"/>
+<text x="280" y="41" font-size="11" text-anchor="middle">S-009 ログイン</text>
+<rect x="405.0" y="18" width="150" height="38" rx="3" fill="#ECECFF" stroke="#9370DB"/>
+<text x="480" y="41" font-size="11" text-anchor="middle">AuthService</text>
+<rect x="610.0" y="18" width="140" height="38" rx="3" fill="#ECECFF" stroke="#9370DB"/>
+<text x="680" y="41" font-size="11" text-anchor="middle">ApiClient</text>
+<rect x="810.0" y="18" width="160" height="38" rx="3" fill="#ECECFF" stroke="#9370DB"/>
+<text x="890" y="41" font-size="11" text-anchor="middle">サーバー(FastAPI)</text>
+<rect x="10" y="254" width="960" height="312" fill="none" stroke="#888"/>
+<path d="M10,254 l46,0 l0,12 l-6,6 l-40,0 z" fill="#EEEEEE" stroke="#888"/>
+<text x="18" y="267" font-size="10" font-weight="bold">alt</text>
+<text x="62" y="267" font-size="10">[認証成功]</text>
+<line x1="10" y1="434" x2="970" y2="434" stroke="#888" stroke-dasharray="5 4"/>
+<text x="18" y="430" font-size="10">[認証失敗]</text>
+<line x1="90" y1="104" x2="280" y2="104" stroke="#333"/>
+<polygon points="280,104 271,100 271,108" fill="#333"/>
+<text x="185.0" y="99" font-size="10.5" text-anchor="middle" fill="#333">メール・パスワード入力 → ログイン</text>
+<line x1="280" y1="148" x2="480" y2="148" stroke="#333"/>
+<polygon points="480,148 471,144 471,152" fill="#333"/>
+<text x="380.0" y="143" font-size="10.5" text-anchor="middle" fill="#333">login(email, pw)</text>
+<line x1="480" y1="192" x2="680" y2="192" stroke="#333"/>
+<polygon points="680,192 671,188 671,196" fill="#333"/>
+<text x="580.0" y="187" font-size="10.5" text-anchor="middle" fill="#333">POST /auth/login (A-002)</text>
+<line x1="680" y1="236" x2="890" y2="236" stroke="#333"/>
+<polygon points="890,236 881,232 881,240" fill="#333"/>
+<text x="785.0" y="231" font-size="10.5" text-anchor="middle" fill="#333">HTTPS リクエスト</text>
+<line x1="890" y1="280" x2="680" y2="280" stroke="#333" stroke-dasharray="6 4"/>
+<polygon points="680,280 689,276 689,284" fill="#333"/>
+<text x="785.0" y="275" font-size="10.5" text-anchor="middle" fill="#333">200 {token, account_id}</text>
+<line x1="680" y1="324" x2="480" y2="324" stroke="#333" stroke-dasharray="6 4"/>
+<polygon points="480,324 489,320 489,328" fill="#333"/>
+<text x="580.0" y="319" font-size="10.5" text-anchor="middle" fill="#333">token</text>
+<line x1="480" y1="368" x2="280" y2="368" stroke="#333" stroke-dasharray="6 4"/>
+<polygon points="280,368 289,364 289,372" fill="#333"/>
+<text x="380.0" y="363" font-size="10.5" text-anchor="middle" fill="#333">セッション確立</text>
+<line x1="280" y1="412" x2="90" y2="412" stroke="#333" stroke-dasharray="6 4"/>
+<polygon points="90,412 99,408 99,416" fill="#333"/>
+<text x="185.0" y="407" font-size="10.5" text-anchor="middle" fill="#333">S-001 ホームへ</text>
+<line x1="890" y1="456" x2="680" y2="456" stroke="#333" stroke-dasharray="6 4"/>
+<polygon points="680,456 689,452 689,460" fill="#333"/>
+<text x="785.0" y="451" font-size="10.5" text-anchor="middle" fill="#333">401 / 429</text>
+<line x1="680" y1="500" x2="280" y2="500" stroke="#333" stroke-dasharray="6 4"/>
+<polygon points="280,500 289,496 289,504" fill="#333"/>
+<text x="480.0" y="495" font-size="10.5" text-anchor="middle" fill="#333">エラー</text>
+<line x1="280" y1="544" x2="90" y2="544" stroke="#333" stroke-dasharray="6 4"/>
+<polygon points="90,544 99,540 99,548" fill="#333"/>
+<text x="185.0" y="539" font-size="10.5" text-anchor="middle" fill="#333">やさしいエラー表示</text>
+<circle cx="90" cy="642" r="7" fill="#fff" stroke="#333"/>
+<line x1="90" y1="649" x2="90" y2="666" stroke="#333"/>
+<line x1="79" y1="656" x2="101" y2="656" stroke="#333"/>
+<line x1="90" y1="666" x2="81" y2="680" stroke="#333"/>
+<line x1="90" y1="666" x2="99" y2="680" stroke="#333"/>
+<text x="90" y="686" font-size="11" text-anchor="middle">利用者</text>
+<rect x="205.0" y="634" width="150" height="38" rx="3" fill="#ECECFF" stroke="#9370DB"/>
+<text x="280" y="657" font-size="11" text-anchor="middle">S-009 ログイン</text>
+<rect x="405.0" y="634" width="150" height="38" rx="3" fill="#ECECFF" stroke="#9370DB"/>
+<text x="480" y="657" font-size="11" text-anchor="middle">AuthService</text>
+<rect x="610.0" y="634" width="140" height="38" rx="3" fill="#ECECFF" stroke="#9370DB"/>
+<text x="680" y="657" font-size="11" text-anchor="middle">ApiClient</text>
+<rect x="810.0" y="634" width="160" height="38" rx="3" fill="#ECECFF" stroke="#9370DB"/>
+<text x="890" y="657" font-size="11" text-anchor="middle">サーバー(FastAPI)</text>
+<text x="505.0" y="14" font-size="13" text-anchor="middle" font-weight="bold">ログインする(UC-14) — drawio版</text>
+</svg>

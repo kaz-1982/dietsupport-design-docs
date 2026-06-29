@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="why-tree" name="原因ツリー">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" guides="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="P" value="問題：ダイエット（食事・運動・体重の記録）が続かない" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#333333;fontStyle=1" vertex="1" parent="1"><mxGeometry x="40" y="565" width="260" height="60" as="geometry" /></mxCell>
+        <mxCell id="A" value="A. 記録する「きっかけ」がない（→忘れる）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333" vertex="1" parent="1"><mxGeometry x="340" y="90" width="260" height="60" as="geometry" /></mxCell>
+        <mxCell id="B" value="B. 記録の「手間」が大きい（→面倒）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333" vertex="1" parent="1"><mxGeometry x="340" y="390" width="260" height="60" as="geometry" /></mxCell>
+        <mxCell id="C" value="C. 続ける「動機・手応え」が弱い" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333" vertex="1" parent="1"><mxGeometry x="340" y="740" width="260" height="60" as="geometry" /></mxCell>
+        <mxCell id="D" value="D. 忙しさ・例外でリズムが崩れ戻れない" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333" vertex="1" parent="1"><mxGeometry x="340" y="1040" width="260" height="60" as="geometry" /></mxCell>
+        <mxCell id="A1" value="記録するタイミングが習慣に紐づいていない" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333" vertex="1" parent="1"><mxGeometry x="700" y="40" width="280" height="60" as="geometry" /></mxCell>
+        <mxCell id="A2" value="思い出させる通知・リマインドがない／弱い" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333" vertex="1" parent="1"><mxGeometry x="700" y="140" width="280" height="60" as="geometry" /></mxCell>
+        <mxCell id="B1" value="同じメニューでも毎回ゼロから入力（再利用できない）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333" vertex="1" parent="1"><mxGeometry x="700" y="240" width="280" height="60" as="geometry" /></mxCell>
+        <mxCell id="B2" value="カロリー・PFCを毎回手入力／計算が分からない" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333" vertex="1" parent="1"><mxGeometry x="700" y="340" width="280" height="60" as="geometry" /></mxCell>
+        <mxCell id="B3" value="食事・運動・体重をまとめて記録できない（バラバラ）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333" vertex="1" parent="1"><mxGeometry x="700" y="440" width="280" height="60" as="geometry" /></mxCell>
+        <mxCell id="B4" value="操作・画面が複雑で入力に時間がかかる（前アプリ）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333" vertex="1" parent="1"><mxGeometry x="700" y="540" width="280" height="60" as="geometry" /></mxCell>
+        <mxCell id="C1" value="記録と体重の変化がつながって見えず成果を実感できない" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333" vertex="1" parent="1"><mxGeometry x="700" y="640" width="280" height="60" as="geometry" /></mxCell>
+        <mxCell id="C2" value="「同じメニューだから記録しても意味がない」と感じる" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333" vertex="1" parent="1"><mxGeometry x="700" y="740" width="280" height="60" as="geometry" /></mxCell>
+        <mxCell id="C3" value="続けた達成感・ごほうびの見える化がない" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333" vertex="1" parent="1"><mxGeometry x="700" y="840" width="280" height="60" as="geometry" /></mxCell>
+        <mxCell id="D1" value="忙しい日に後回しになり、そのまま途切れる" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333" vertex="1" parent="1"><mxGeometry x="700" y="940" width="280" height="60" as="geometry" /></mxCell>
+        <mxCell id="D2" value="外食など「いつもと違う日」の記録が面倒で止まる" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333" vertex="1" parent="1"><mxGeometry x="700" y="1040" width="280" height="60" as="geometry" /></mxCell>
+        <mxCell id="D3" value="一度抜けると「もういいや」で復帰できない" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333" vertex="1" parent="1"><mxGeometry x="700" y="1140" width="280" height="60" as="geometry" /></mxCell>
+        <mxCell id="ePA" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="P" target="A"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ePB" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="P" target="B"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ePC" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="P" target="C"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ePD" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="P" target="D"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eAA1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="A" target="A1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eAA2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="A" target="A2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eBB1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="B" target="B1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eBB2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="B" target="B2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eBB3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="B" target="B3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eBB4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="B" target="B4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eCC1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="C" target="C1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eCC2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="C" target="C2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eCC3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="C" target="C3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eDD1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="D" target="D1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eDD2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="D" target="D2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eDD3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="D" target="D3"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

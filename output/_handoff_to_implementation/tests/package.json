@@ -1,0 +1,14 @@
+{
+  "name": "dietsupport-red-tests",
+  "private": true,
+  "type": "module",
+  "description": "Phase 3.5 ゲート2: Red テスト(Vitest=Domain/Application/UI)。実装(Phase 4)で _stubs を本実装に置き換え Green 化する。",
+  "scripts": {
+    "test": "vitest run",
+    "test:unit": "vitest run unit",
+    "test:acceptance": "vitest run acceptance"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.9"
+  }
+}

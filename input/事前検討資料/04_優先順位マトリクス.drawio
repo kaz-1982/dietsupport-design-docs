@@ -1,0 +1,24 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="matrix" name="効果×実現性">
+    <mxGraphModel dx="800" dy="600" grid="1" gridSize="10" guides="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="826" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="q2" value="計画してやる（効果大×実現しにくい）" style="whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#999999;verticalAlign=top;align=left;fontStyle=1" vertex="1" parent="1"><mxGeometry x="80" y="80" width="300" height="240" as="geometry" /></mxCell>
+        <mxCell id="q1" value="最優先（すぐやる）（効果大×実現しやすい）" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#999999;verticalAlign=top;align=left;fontStyle=1" vertex="1" parent="1"><mxGeometry x="380" y="80" width="300" height="240" as="geometry" /></mxCell>
+        <mxCell id="q3" value="見送り・保留（効果小×実現しにくい）" style="whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;verticalAlign=top;align=left;fontStyle=1" vertex="1" parent="1"><mxGeometry x="80" y="320" width="300" height="240" as="geometry" /></mxCell>
+        <mxCell id="q4" value="余力で実施（効果小〜中×実現しやすい）" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#999999;verticalAlign=top;align=left;fontStyle=1" vertex="1" parent="1"><mxGeometry x="380" y="320" width="300" height="240" as="geometry" /></mxCell>
+        <mxCell id="yaxis" value="効果 大 ↑ ／ 小 ↓" style="text;html=1;align=center;rotation=-90" vertex="1" parent="1"><mxGeometry x="-10" y="310" width="120" height="20" as="geometry" /></mxCell>
+        <mxCell id="xaxis" value="実現 しにくい ← ／ → しやすい" style="text;html=1;align=center" vertex="1" parent="1"><mxGeometry x="280" y="570" width="240" height="20" as="geometry" /></mxCell>
+        <mxCell id="T1" value="T1 食事を1タップ記録" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#22aa22;strokeWidth=2" vertex="1" parent="1"><mxGeometry x="410" y="105" width="250" height="44" as="geometry" /></mxCell>
+        <mxCell id="T6" value="T6 ◎○で0の日をなくす＋再開" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#22aa22;strokeWidth=2" vertex="1" parent="1"><mxGeometry x="410" y="160" width="250" height="44" as="geometry" /></mxCell>
+        <mxCell id="T2" value="T2 3本柱を1画面に集約（土台）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333" vertex="1" parent="1"><mxGeometry x="392" y="250" width="250" height="44" as="geometry" /></mxCell>
+        <mxCell id="T4" value="T4 統合ダッシュボード" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#22aa22;strokeWidth=2" vertex="1" parent="1"><mxGeometry x="100" y="160" width="250" height="44" as="geometry" /></mxCell>
+        <mxCell id="T3" value="T3 習慣固定＋リマインド" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333" vertex="1" parent="1"><mxGeometry x="410" y="350" width="250" height="44" as="geometry" /></mxCell>
+        <mxCell id="T5" value="T5 ◎○カレンダー＋アイコン" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333" vertex="1" parent="1"><mxGeometry x="410" y="410" width="250" height="44" as="geometry" /></mxCell>
+        <mxCell id="q3note" value="該当なし（品質を下げて捨てた案はありません）" style="text;html=1;align=left;fontColor=#999999" vertex="1" parent="1"><mxGeometry x="95" y="350" width="270" height="40" as="geometry" /></mxCell>
+        <mxCell id="gatenote" value="※全6対策が品質ゲート（市販アプリ同等以上）を通過。緑枠＝効きどころ（多くの原因に効く）" style="text;html=1;align=left;fontColor=#22aa22" vertex="1" parent="1"><mxGeometry x="80" y="600" width="600" height="20" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

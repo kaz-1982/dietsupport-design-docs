@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="220" viewBox="0 0 760 220" content="&lt;mxfile host=&quot;app.diagrams.net&quot; type=&quot;device&quot;&gt;&lt;diagram id=&quot;d1&quot; name=&quot;物理データモデル(主要テーブル定義)&quot;&gt;&lt;mxGraphModel dx=&quot;900&quot; dy=&quot;700&quot; grid=&quot;1&quot; gridSize=&quot;10&quot; guides=&quot;1&quot; connect=&quot;1&quot; arrows=&quot;1&quot; fold=&quot;1&quot; page=&quot;1&quot; pageScale=&quot;1&quot; pageWidth=&quot;760&quot; pageHeight=&quot;220&quot; math=&quot;0&quot; shadow=&quot;0&quot;&gt;&lt;root&gt;&lt;mxCell id=&quot;0&quot;/&gt;&lt;mxCell id=&quot;1&quot; parent=&quot;0&quot;/&gt;&lt;mxCell id=&quot;acct&quot; value=&quot;account&amp;#10;TEXT email PK&amp;#10;BLOB salt&amp;#10;TEXT pw_hash&amp;#10;TEXT account_id&amp;#10;TEXT created_at&quot; style=&quot;shape=table;startSize=26;container=0;collapsible=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#DAE8FC;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;60&quot; y=&quot;50&quot; width=&quot;300&quot; height=&quot;120&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;sync&quot; value=&quot;sync_record&amp;#10;TEXT account_id PK&amp;#10;TEXT tbl PK&amp;#10;TEXT id PK&amp;#10;TEXT updated_at&amp;#10;INTEGER deleted&amp;#10;TEXT payload (=JSON)&quot; style=&quot;shape=table;startSize=26;container=0;collapsible=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#DAE8FC;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;420&quot; y=&quot;40&quot; width=&quot;300&quot; height=&quot;140&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;&lt;/diagram&gt;&lt;/mxfile&gt;" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="60" y="50" width="300" height="120" fill="#DAE8FC" stroke="#333333"/>
+<line x1="60" y1="72" x2="360" y2="72" stroke="#333333"/>
+<text x="210.0" y="66" font-size="12" text-anchor="middle" font-weight="bold">account</text>
+<text x="68" y="86" font-size="10.5" text-anchor="start">TEXT email PK</text>
+<text x="68" y="100" font-size="10.5" text-anchor="start">BLOB salt</text>
+<text x="68" y="114" font-size="10.5" text-anchor="start">TEXT pw_hash</text>
+<text x="68" y="128" font-size="10.5" text-anchor="start">TEXT account_id</text>
+<text x="68" y="142" font-size="10.5" text-anchor="start">TEXT created_at</text>
+<rect x="420" y="40" width="300" height="140" fill="#DAE8FC" stroke="#333333"/>
+<line x1="420" y1="62" x2="720" y2="62" stroke="#333333"/>
+<text x="570.0" y="56" font-size="12" text-anchor="middle" font-weight="bold">sync_record</text>
+<text x="428" y="76" font-size="10.5" text-anchor="start">TEXT account_id PK</text>
+<text x="428" y="90" font-size="10.5" text-anchor="start">TEXT tbl PK</text>
+<text x="428" y="104" font-size="10.5" text-anchor="start">TEXT id PK</text>
+<text x="428" y="118" font-size="10.5" text-anchor="start">TEXT updated_at</text>
+<text x="428" y="132" font-size="10.5" text-anchor="start">INTEGER deleted</text>
+<text x="428" y="146" font-size="10.5" text-anchor="start">TEXT payload (=JSON)</text>
+<text x="380.0" y="20" font-size="14" text-anchor="middle" font-weight="bold">物理データモデル(主要テーブル定義)</text>
+</svg>

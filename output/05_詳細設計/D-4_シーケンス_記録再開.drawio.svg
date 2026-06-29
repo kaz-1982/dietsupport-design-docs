@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="414" viewBox="0 0 810 414" content="&lt;mxfile host=&quot;app.diagrams.net&quot; type=&quot;device&quot;&gt;&lt;diagram id=&quot;seq&quot; name=&quot;抜けた記録を再開する(UC-11) — drawio版&quot;&gt;&lt;mxGraphModel dx=&quot;900&quot; dy=&quot;700&quot; grid=&quot;1&quot; gridSize=&quot;10&quot; guides=&quot;1&quot; connect=&quot;1&quot; arrows=&quot;1&quot; fold=&quot;1&quot; page=&quot;1&quot; pageScale=&quot;1&quot; pageWidth=&quot;810&quot; pageHeight=&quot;414&quot; math=&quot;0&quot; shadow=&quot;0&quot;&gt;&lt;root&gt;&lt;mxCell id=&quot;0&quot;/&gt;&lt;mxCell id=&quot;1&quot; parent=&quot;0&quot;/&gt;&lt;mxCell id=&quot;U&quot; value=&quot;利用者&quot; style=&quot;shape=umlLifeline;participant=umlActor;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;65&quot; y=&quot;20&quot; width=&quot;30&quot; height=&quot;348&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;APP&quot; value=&quot;アプリ起動&quot; style=&quot;shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;205&quot; y=&quot;20&quot; width=&quot;150&quot; height=&quot;348&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;RD&quot; value=&quot;ResumeDetector&quot; style=&quot;shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;410&quot; y=&quot;20&quot; width=&quot;160&quot; height=&quot;348&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;UI&quot; value=&quot;S-001 ホーム&quot; style=&quot;shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;615&quot; y=&quot;20&quot; width=&quot;150&quot; height=&quot;348&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;m0&quot; value=&quot;detectGap(today)&quot; style=&quot;html=1;verticalAlign=bottom;endArrow=block;rounded=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;mxPoint x=&quot;280&quot; y=&quot;104&quot; as=&quot;sourcePoint&quot;/&gt;&lt;mxPoint x=&quot;490&quot; y=&quot;104&quot; as=&quot;targetPoint&quot;/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;m1&quot; value=&quot;{ gap: true }&quot; style=&quot;html=1;verticalAlign=bottom;endArrow=block;rounded=0;dashed=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;mxPoint x=&quot;490&quot; y=&quot;148&quot; as=&quot;sourcePoint&quot;/&gt;&lt;mxPoint x=&quot;280&quot; y=&quot;148&quot; as=&quot;targetPoint&quot;/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;m2&quot; value=&quot;再開導線バナーを表示(責めない表示)&quot; style=&quot;html=1;verticalAlign=bottom;endArrow=block;rounded=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;mxPoint x=&quot;280&quot; y=&quot;192&quot; as=&quot;sourcePoint&quot;/&gt;&lt;mxPoint x=&quot;690&quot; y=&quot;192&quot; as=&quot;targetPoint&quot;/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;m3&quot; value=&quot;「今日からはじめる」&quot; style=&quot;html=1;verticalAlign=bottom;endArrow=block;rounded=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;mxPoint x=&quot;80&quot; y=&quot;236&quot; as=&quot;sourcePoint&quot;/&gt;&lt;mxPoint x=&quot;690&quot; y=&quot;236&quot; as=&quot;targetPoint&quot;/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;m4&quot; value=&quot;S-002 へ(当日記録を開始)&quot; style=&quot;html=1;verticalAlign=bottom;endArrow=block;rounded=0;dashed=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;mxPoint x=&quot;690&quot; y=&quot;280&quot; as=&quot;sourcePoint&quot;/&gt;&lt;mxPoint x=&quot;80&quot; y=&quot;280&quot; as=&quot;targetPoint&quot;/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;&lt;/diagram&gt;&lt;/mxfile&gt;" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="80" y1="72" x2="80" y2="368" stroke="#999" stroke-dasharray="3 3"/>
+<line x1="280" y1="72" x2="280" y2="368" stroke="#999" stroke-dasharray="3 3"/>
+<line x1="490" y1="72" x2="490" y2="368" stroke="#999" stroke-dasharray="3 3"/>
+<line x1="690" y1="72" x2="690" y2="368" stroke="#999" stroke-dasharray="3 3"/>
+<circle cx="80" cy="26" r="7" fill="#fff" stroke="#333"/>
+<line x1="80" y1="33" x2="80" y2="50" stroke="#333"/>
+<line x1="69" y1="40" x2="91" y2="40" stroke="#333"/>
+<line x1="80" y1="50" x2="71" y2="64" stroke="#333"/>
+<line x1="80" y1="50" x2="89" y2="64" stroke="#333"/>
+<text x="80" y="70" font-size="11" text-anchor="middle">利用者</text>
+<rect x="205.0" y="18" width="150" height="38" rx="3" fill="#ECECFF" stroke="#9370DB"/>
+<text x="280" y="41" font-size="11" text-anchor="middle">アプリ起動</text>
+<rect x="410.0" y="18" width="160" height="38" rx="3" fill="#ECECFF" stroke="#9370DB"/>
+<text x="490" y="41" font-size="11" text-anchor="middle">ResumeDetector</text>
+<rect x="615.0" y="18" width="150" height="38" rx="3" fill="#ECECFF" stroke="#9370DB"/>
+<text x="690" y="41" font-size="11" text-anchor="middle">S-001 ホーム</text>
+<line x1="280" y1="104" x2="490" y2="104" stroke="#333"/>
+<polygon points="490,104 481,100 481,108" fill="#333"/>
+<text x="385.0" y="99" font-size="10.5" text-anchor="middle" fill="#333">detectGap(today)</text>
+<line x1="490" y1="148" x2="280" y2="148" stroke="#333" stroke-dasharray="6 4"/>
+<polygon points="280,148 289,144 289,152" fill="#333"/>
+<text x="385.0" y="143" font-size="10.5" text-anchor="middle" fill="#333">{ gap: true }</text>
+<line x1="280" y1="192" x2="690" y2="192" stroke="#333"/>
+<polygon points="690,192 681,188 681,196" fill="#333"/>
+<text x="485.0" y="187" font-size="10.5" text-anchor="middle" fill="#333">再開導線バナーを表示(責めない表示)</text>
+<line x1="80" y1="236" x2="690" y2="236" stroke="#333"/>
+<polygon points="690,236 681,232 681,240" fill="#333"/>
+<text x="385.0" y="231" font-size="10.5" text-anchor="middle" fill="#333">「今日からはじめる」</text>
+<line x1="690" y1="280" x2="80" y2="280" stroke="#333" stroke-dasharray="6 4"/>
+<polygon points="80,280 89,276 89,284" fill="#333"/>
+<text x="385.0" y="275" font-size="10.5" text-anchor="middle" fill="#333">S-002 へ(当日記録を開始)</text>
+<circle cx="80" cy="378" r="7" fill="#fff" stroke="#333"/>
+<line x1="80" y1="385" x2="80" y2="402" stroke="#333"/>
+<line x1="69" y1="392" x2="91" y2="392" stroke="#333"/>
+<line x1="80" y1="402" x2="71" y2="416" stroke="#333"/>
+<line x1="80" y1="402" x2="89" y2="416" stroke="#333"/>
+<text x="80" y="422" font-size="11" text-anchor="middle">利用者</text>
+<rect x="205.0" y="370" width="150" height="38" rx="3" fill="#ECECFF" stroke="#9370DB"/>
+<text x="280" y="393" font-size="11" text-anchor="middle">アプリ起動</text>
+<rect x="410.0" y="370" width="160" height="38" rx="3" fill="#ECECFF" stroke="#9370DB"/>
+<text x="490" y="393" font-size="11" text-anchor="middle">ResumeDetector</text>
+<rect x="615.0" y="370" width="150" height="38" rx="3" fill="#ECECFF" stroke="#9370DB"/>
+<text x="690" y="393" font-size="11" text-anchor="middle">S-001 ホーム</text>
+<text x="405.0" y="14" font-size="13" text-anchor="middle" font-weight="bold">抜けた記録を再開する(UC-11) — drawio版</text>
+</svg>
