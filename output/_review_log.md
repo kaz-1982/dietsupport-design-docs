@@ -653,3 +653,12 @@ pytest:  19 failed in 0.05s                                  passed 0
 - 旧Mermaidレンダリング済SVG(D-4_シーケンス_*.svg 4枚)は削除。
 - 注意: markdown画像参照は前後に空行が必要(無いとVSCodeプレビューで非表示)。
 - 最終: 図参照18件すべて解決・孤立SVG0・check.py緑(30文書)。**output配下の全図がdrawio.svgに統一**(Mermaidは_handoff snapshotとD-4の<details>ソースのみ)。
+
+---
+
+## ハーネス改修(Phase 5「追加仕様(追補+マージ)」試行導入・2026-07-04)
+
+- **経緯**: 本案件で v1.0 リリース後の機能追加(改修)が発生するため、`docs/master-patch/`(先行設計済みパッチ)を本案件コピーへ適用。
+- **適用内容**: `CLAUDE.md`(Phase 5 追加・ルール7→8・v0.6)/ `WORKFLOW.md`(§1図・§2役割・§3ディレクトリ・新設§9)/ `harness/05_addendum_workflow.md`・`06_addendum_quality.md`・`templates/{CR-N_変更要求書, addendum_overview, merge_checklist}.md` 配置 / ルート `ChangeLog.md` に 0.6.0 記録。
+- **運用要点**: 追加仕様は `output/_change_requests/CR-*.md` 起票 → `output/addendum/<name>/` に隔離して設計(本体は直接編集禁止)→ 実装完了+受入緑でマージ → `_merged/` にアーカイブ。
+- **注**: 本ログ既出の「Phase 5 逆同期(2026-06-27)」は実装↔ドキュメント整合(逆同期)作業の呼称であり、本改修で新設したハーネスの Phase 5(追加仕様)とは別物。
